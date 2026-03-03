@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+leaked2.txt
